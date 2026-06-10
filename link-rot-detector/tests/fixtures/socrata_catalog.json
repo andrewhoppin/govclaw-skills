@@ -1,0 +1,33 @@
+{
+  "results": [
+    {
+      "resource": {
+        "id": "abcd-1234",
+        "name": "Tabular Budget Dataset",
+        "description": "A normal tabular dataset.",
+        "type": "dataset",
+        "updatedAt": "2026-05-01T00:00:00.000Z"
+      },
+      "link": "https://data.example.gov/d/abcd-1234",
+      "permalink": "https://data.example.gov/d/abcd-1234",
+      "metadata": {
+        "domain_metadata": [
+          {"key": "Common-Core_Update-Frequency", "value": "Annually"}
+        ]
+      }
+    },
+    {
+      "resource": {
+        "id": "wxyz-9999",
+        "name": "Fish Stocking Map",
+        "description": "A geospatial map dataset (non-tabular).",
+        "type": "map",
+        "updatedAt": "2026-04-15T00:00:00.000Z"
+      },
+      "link": "https://data.example.gov/d/wxyz-9999",
+      "permalink": "https://data.example.gov/d/wxyz-9999",
+      "metadata": {}
+    }
+  ],
+  "resultSetSize": 2
+}

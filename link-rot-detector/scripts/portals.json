@@ -1,0 +1,9 @@
+{
+  "comment": "GovClaw portal set for scheduled link-rot runs (Spec 003 R2/R7). Selection criteria: US government, responsive API, catalog 200-5,000 datasets (data.ny.gov grandfathered as the Spec 001 anchor portal).",
+  "portals": [
+    { "portal": "data.ny.gov", "type": "socrata" },
+    { "portal": "data.ca.gov", "type": "ckan" },
+    { "portal": "data.boston.gov", "type": "ckan" },
+    { "portal": "data.medicaid.gov", "type": "dkan" }
+  ]
+}

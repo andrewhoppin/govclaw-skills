@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "result": {
+    "count": 2,
+    "results": [
+      {
+        "id": "ckan-id-1",
+        "name": "example-budget-data",
+        "title": "Example Budget Data",
+        "notes": "City budget data.",
+        "metadata_modified": "2026-05-20T12:00:00",
+        "accrualPeriodicity": "Monthly",
+        "resources": [
+          {"format": "CSV", "url": "https://files.example.gov/budget.csv"},
+          {"format": "JSON", "url": "https://files.example.gov/budget.json"}
+        ]
+      },
+      {
+        "id": "ckan-id-2",
+        "name": "transit-routes",
+        "title": "Transit Routes",
+        "notes": null,
+        "metadata_modified": "2026-03-10T09:30:00",
+        "resources": [
+          {"format": "SHP", "url": "ftp://legacy.example.gov/routes.shp"},
+          {"format": "GeoJSON", "url": "https://files.example.gov/routes.geojson"},
+          {"format": "HTML", "url": ""}
+        ]
+      }
+    ]
+  }
+}

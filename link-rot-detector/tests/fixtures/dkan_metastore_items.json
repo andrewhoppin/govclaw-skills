@@ -1,0 +1,32 @@
+[
+  {
+    "@type": "dcat:Dataset",
+    "identifier": "uuid-0001",
+    "title": "State Drug Utilization Data 1991",
+    "description": "Drug utilization data reported by states.",
+    "modified": "2026-04-03T13:53:37+00:00",
+    "accrualPeriodicity": "R/P1Y",
+    "distribution": [
+      {
+        "@type": "dcat:Distribution",
+        "format": "csv",
+        "downloadURL": "https://download.example.gov/data-1991.csv"
+      }
+    ]
+  },
+  {
+    "@type": "dcat:Dataset",
+    "identifier": "uuid-0002",
+    "title": "Provider Enrollment Snapshot",
+    "description": "Quarterly provider enrollment snapshot.",
+    "modified": "2026-01-15T08:00:00+00:00",
+    "distribution": [
+      {
+        "@type": "dcat:Distribution",
+        "format": "json",
+        "accessURL": "https://api.example.gov/access/2"
+      },
+      "malformed-entry-should-be-skipped"
+    ]
+  }
+]
