@@ -1,23 +1,47 @@
+---
+name: link-rot-detector
+description: >
+  Detect broken, redirected, and suspect links across government open-data
+  portals. Use when you need to audit link health on a Socrata portal
+  (e.g., data.ny.gov). Checks HTTP status, redirect chains, and
+  content-type mismatches. Outputs JSON + Markdown reports with cost
+  telemetry and writes findings to a longitudinal SQLite corpus.
+license: MIT
+compatibility: >
+  Python 3.11+, httpx package, network access to target portal and
+  api.us.socrata.com. No API keys required.
+metadata:
+  author: govclaw
+  version: "0.1.0"
+allowed-tools: Bash(python3:*) Bash(pip:*) Read Write
+---
+
 # Link-Rot Detector
 
 Detect broken, redirected, and suspect links across government open-data portals. Currently supports Socrata portals (e.g., data.ny.gov). Part of the GovClaw data-quality toolkit.
 
-## Usage
+## When to Use
 
-Run a link-rot check against data.ny.gov (or any Socrata portal):
+- Auditing link health on a government open-data portal
+- Checking for broken download endpoints, redirected landing pages, or content-type mismatches
+- Building a longitudinal corpus of data-quality findings across repeated runs
 
-```bash
-# Full catalog scan
-cd skills/link-rot-detector
-pip install -r scripts/requirements.txt
-python scripts/link_rot_detector.py --portal data.ny.gov
+## Procedure
 
-# Smoke test (10 datasets, <60s)
-python scripts/link_rot_detector.py --portal data.ny.gov --limit 10
+1. Install dependencies: `pip install -r scripts/requirements.txt`
+2. Run the detector:
+   ```bash
+   # Smoke test (10 datasets, <60s)
+   python scripts/link_rot_detector.py --portal data.ny.gov --limit 10
 
-# Custom settings
-python scripts/link_rot_detector.py --portal data.ny.gov --concurrency 4 --rate-limit 5 --timeout 15
-```
+   # Full catalog scan
+   python scripts/link_rot_detector.py --portal data.ny.gov
+
+   # Custom settings
+   python scripts/link_rot_detector.py --portal data.ny.gov --concurrency 4 --rate-limit 5 --timeout 15
+   ```
+3. Check `reports/` for JSON + Markdown output
+4. Query `corpus/govclaw_corpus.sqlite` for longitudinal analysis
 
 ## What It Does
 
